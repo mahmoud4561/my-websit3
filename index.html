@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OtakuVision - Anime Art Portfolio & Services</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Custom styles for anime-inspired vibes */
+        body {
+              background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+              font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/495f7baa-9579-4827-8ea4-3afb66875a47.png') no-repeat center center / cover;
+            min-height: 100vh;
+        }
+        .gallery-item img {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        nav a {
+            position: relative;
+        }
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #fbbf24;
+            transition: width 0.3s ease;
+        }
+        nav a:hover::after,
+        nav a.active::after {
+            width: 100%;
+        }
+    </style>
+    <!-- style -->
+</head>
+<body class="bg-gray-100 text-gray-900">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-purple-700 to-indigo-800 text-white fixed top-0 w-full z-10 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">OtakuVision</h1>
+            <ul class="flex space-x-6 hidden md:flex">
+                <li><a href="#home" class="hover:text-yellow-300 transition-colors duration-300 active">Home</a></li>
+                <li><a href="#portfolio" class="hover:text-yellow-300 transition-colors duration-300">Portfolio</a></li>
+                <li><a href="#services" class="hover:text-yellow-300 transition-colors duration-300">Services</a></li>
+                <li><a href="#about" class="hover:text-yellow-300 transition-colors duration-300">About</a></li>
+                <li><a href="#contact" class="hover:text-yellow-300 transition-colors duration-300">Contact</a></li>
+                <li><a href="#blog" class="hover:text-yellow-300 transition-colors duration-300">Blog</a></li>
+            </ul>
+            <button class="md:hidden" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+        </nav>
+        <ul id="mobile-menu" class="md:hidden bg-purple-600 px-6 pb-4 space-y-2 hidden">
+            <li><a href="#home" class="block hover:text-yellow-300 transition-colors duration-300">Home</a></li>
+            <li><a href="#portfolio" class="block hover:text-yellow-300 transition-colors duration-300">Portfolio</a></li>
+            <li><a href="#services" class="block hover:text-yellow-300 transition-colors duration-300">Services</a></li>
+            <li><a href="#about" class="block hover:text-yellow-300 transition-colors duration-300">About</a></li>
+            <li><a href="#contact" class="block hover:text-yellow-300 transition-colors duration-300">Contact</a></li>
+            <li><a href="#blog" class="block hover:text-yellow-300 transition-colors duration-300">Blog</a></li>
+        </ul>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-bg flex items-center justify-center text-center text-white pt-20">
+        <div class="container mx-auto px-6 fade-in" id="hero-content">
+            <img src="┍ 🟢 • 緑 • 🟢 ┑.jpeg" alt="Dramatic neon-lit cyberpunk cityscape with floating anime-style characters, vibrant pinks and blues dominating the futuristic skyline at night, inspired by shadowy ninjas and glowing mecha" class="mx-auto mb-8 rounded-lg shadow-2xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="fallback bg-gradient-to-br from-pink-500 to-blue-500 p-8 rounded-lg" style="display:none;">
+                <p class="text-white text-2xl font-bold">Anime Hero Placeholder</p>
+            </div>
+            <h2 class="text-5xl font-bold mb-4">Welcome to OtakuVision</h2>
+            <p class="text-xl mb-8">Step into a world of anime dreams, crafted with a royal touch from Amir.</p>
+            <a href="#portfolio" class="bg-yellow-500 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-yellow-400 transition duration-300">Explore Portfolio</a>
+        </div>
+    </section>
+
+    <!-- Portfolio/Gallery Section -->
+    <section id="portfolio" class="py-20 bg-gray-200">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">Anime Art Gallery</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="1.jpg" alt="Detailed digital illustration of a mystical samurai wielding dual katanas in a cherry blossom storm, with ethereal energy swirling in vibrant reds and golds, anime style reminiscent of Studio Ghibli"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-red-500 to-gold-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 1</p></div>
+                </div>
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="2.jpg" alt="Cyberpunk android girl with glowing blue eyes and neon tattoos wielding a laser sword, set against a dystopian Tokyo backdrop in bold electric blues and pinks, high-tech anime aesthetic"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-blue-500 to-pink-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 2</p></div>
+                </div>
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="3.jpg"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-green-500 to-purple-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 3</p></div>
+                </div>
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="4.jpg"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-yellow-500 to-red-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 4</p></div>
+                </div>
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="5.jpg"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-orange-500 to-yellow-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 5</p></div>
+                </div>
+                <div class="gallery-item bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <img src="6.jpg" alt="Peaceful tea ceremony with kimono-clad figures under moonlit bamboo, serene blues and silvers capturing traditional elegance, slice-of-life anime aesthetic"onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                    <div class="fallback bg-gradient-to-br from-blue-500 to-silver-500 p-8 text-center" style="display:none;"><p class="text-white">Anime Art 6</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-br from-indigo-100 to-purple-200">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">My Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-palette text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Custom Anime Illustrations</h3>
+                    <p>Tailored digital art pieces inspired by your favorite anime themes.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-code text-4xl text-indigo-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+                    <p>Build responsive, modern websites and web applications with cutting-edge technologies.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-edit text-4xl text-pink-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Graphic Design & Branding</h3>
+                    <p>Professional designs for posters, logos, and anime-themed marketing.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-users text-4xl text-green-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Commissioned Work</h3>
+                    <p>Commission-based animations, comics, or custom artwork.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-book-open text-4xl text-yellow-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Tutorial Services</h3>
+                    <p>Learn anime art techniques through personalized online tutorials.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <i class="fas fa-star text-4xl text-orange-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Concept Art</h3>
+                    <p>Develop visual concepts for anime-inspired stories or projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-6 md:mb-0">
+                <img src="7.jpg" alt="Anime-inspired portrait of a young artist with vibrant dyed hair, wearing casual shirt and glasses, creative expression on face, soft pastel studio lighting highlighting features" class="rounded-full shadow-lg mx-auto" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <div class="fallback bg-gradient-to-br from-pink-400 to-purple-400 p-8 rounded-full text-center" style="display:none;"><p class="text-white font-bold">Profile Placeholder</p></div>
+            </div>
+            <div class="md:w-2/3 md:pl-12 fade-in" id="about-content">
+                <h2 class="text-4xl font-bold mb-6 text-gray-900">About Me</h2>
+                <p class="text-lg mb-4">Hi, I’m the creator behind OtakuVision.</p>
+                <p class="text-lg">I work in anime-style illustration, graphic design, and web development my goal is to deliver creative, high-quality work that blends artistic vision with technical expertise, helping ideas grow into unique digital experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-r from-purple-600 to-indigo-700 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+            <p class="text-xl mb-12">Follow me on social media for updates, commissions, or just to chat about anime!</p>
+            <div class="flex justify-center space-x-8 fade-in" id="contact-content">
+                <a href="https://www.facebook.com/mahmoud.abdelzaher.1291" class="hover:text-blue-400 transition-colors duration-300"><i class="fab fa-facebook text-4xl"></i></a>
+                <a href="https://www.instagram.com/abdelzaher2444?igsh=MXdqZXl6aGJwaXJ5bQ==" class="hover:text-pink-400 transition-colors duration-300"><i class="fab fa-instagram text-4xl"></i></a>
+                <a href="https://www.tiktok.com/@otaku.mode455" class="hover:text-red-400 transition-colors duration-300"><i class="fab fa-tiktok text-4xl"></i></a>
+            </div>
+        </div>
+    </section>
+
+   
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>© 2023 OtakuVision. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    // Hide mobile menu after click
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                    // Update active class
+                    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animations
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+</content>
+</create_file>
